@@ -22,4 +22,4 @@
 
 ### Zrušení identifikace (pro všechny repa v počítači)
 - `git config --global --unset user.name`
-- `git config ..global --unset user.email`
+- `git config --global --unset user.email`
